@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <KspRoot>C:\Path\To\Kerbal Space Program</KspRoot>
+  </PropertyGroup>
+</Project>

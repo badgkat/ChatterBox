@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+artifacts/
+
+# IDE files
+.vs/
+*.code-workspace
+*.user
+*.suo
+AGENTS.md
+Directory.Build.local.props
+
+# Local packaging and planning files
+ChatterBox.sln
+chatterpack.cmd
+chatterpack.ps1
+Roadmap.md
+TEMP-TEST-PREFLIGHT-V2.md
+
+# Local runtime build artifacts copied into GameData
+GameData/ChatterBox/Plugins/*.dll
+GameData/ChatterBox/Plugins/*.pdb
+GameData/ChatterBox-InWork/
+
+# Keep local nested repos or installs out of this repo
+/ChatterBox/
