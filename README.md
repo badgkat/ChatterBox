@@ -431,6 +431,7 @@ CHATTERBOX_SETTINGS
 ## Known Issues
 
 - Action-mode placement uses a fixed corner margin and may need adjustment in some toolbar configurations. Window is moveable, but location will not persist for future ChatterBox pop ups.
+- Animations only work for Wernher and Gene's models. In my testing, this issue carries over to ContractConfigurator's dialog box behavior as well.
 
 ## Audio Credits
 
