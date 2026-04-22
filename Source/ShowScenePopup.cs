@@ -415,32 +415,32 @@ namespace ChatterBox
         }
     }
 
-    internal enum SceneSpeaker
+    public enum SceneSpeaker
     {
         A,
         B
     }
 
-    internal enum ClampToMode
+    public enum ClampToMode
     {
         Aspect,
         Height
     }
 
-    internal enum ScenePresentationMode
+    public enum ScenePresentationMode
     {
         Dialogue,
         Action
     }
 
-    internal enum SceneAnchor
+    public enum SceneAnchor
     {
         Center,
         TopLeft,
         TopRight
     }
 
-    internal enum LineJustify
+    public enum LineJustify
     {
         Auto,
         Left,
@@ -448,14 +448,14 @@ namespace ChatterBox
         Right
     }
 
-    internal enum PortraitSourceMode
+    public enum PortraitSourceMode
     {
         Instructor,
         Image,
         Kerbal
     }
 
-    internal sealed class CharacterConfig
+    public sealed class CharacterConfig
     {
         public string Name;
         public bool HasExplicitName;
@@ -580,7 +580,7 @@ namespace ChatterBox
         }
     }
 
-    internal sealed class LineConfig
+    public sealed class LineConfig
     {
         public SceneSpeaker Speaker;
         public string Text;
@@ -612,7 +612,7 @@ namespace ChatterBox
         }
     }
 
-    internal sealed class ScenePopupDefinition
+    public sealed class ScenePopupDefinition
     {
         public string Title;
         public float Scale;
@@ -1393,7 +1393,7 @@ namespace ChatterBox
     }
 
     [KSPAddon(KSPAddon.Startup.MainMenu, true)]
-    internal sealed class ScenePopupController : MonoBehaviour
+    public sealed class ScenePopupController : MonoBehaviour
     {
         private const string LockId = "ChatterBoxScenePopup";
         private static readonly Queue<ScenePopupDefinition> queue = new Queue<ScenePopupDefinition>();
